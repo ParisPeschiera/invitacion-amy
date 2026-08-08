@@ -1,6 +1,6 @@
 
 
-const CORREO_DESTINO = "cuellarparis232@gmail.com";
+const CORREO_DESTINO = "gracielamirandaprieto@gmail.com";
 
 
 const FECHA_EVENTO = new Date(2026, 7, 22, 17, 0, 0);
